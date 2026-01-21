@@ -2,9 +2,9 @@ import type { Config } from "tailwindcss";
 
 export default {
   darkMode: "class",
-  content: [ "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  "./components/**/*.{js,ts,jsx,tsx}",
-  "./src/**/*.{js,ts,jsx,tsx}",],
+  content: ["./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx}",],
   prefix: "",
   theme: {
     container: {
@@ -17,7 +17,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
-        serif: ['Playfair Display', 'serif'],
+        serif: ['var(--font-roboto-slab)', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",

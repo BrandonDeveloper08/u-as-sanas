@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link"
+import { ArrowRight } from "lucide-react";
 
 const navLinks = [
   { href: "#about", label: "Nosotros" },
@@ -42,7 +44,10 @@ const Navbar = () => {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Button className="btn-primary">
-              Tratamiento Personalizado
+              <Link href="/onboarding" className="flex justify-center items-center">
+                Tratamiento Personalizado
+                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              </Link>
             </Button>
           </div>
 

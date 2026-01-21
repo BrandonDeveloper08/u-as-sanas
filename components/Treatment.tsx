@@ -1,5 +1,6 @@
 import { ArrowRight, Pill, Droplets, Clock, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link"
 
 const treatments = [
   {
@@ -120,8 +121,10 @@ const Treatment = () => {
 
           <div className="text-center mt-12">
             <Button className="btn-primary group">
-              Comenzar tu Tratamiento
-              <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              <Link href="/onboarding" className="flex justify-center items-center">
+                Comenzar tu Tratamiento
+                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              </Link>
             </Button>
           </div>
         </div>

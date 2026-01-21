@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { Button } from "./ui/button";
 
 const Footer = () => {
   return (
@@ -15,8 +16,10 @@ const Footer = () => {
             tratamiento personalizado hoy.
           </p>
           <Button className="bg-white text-primary hover:bg-white/90 font-semibold px-8 py-6 rounded-full text-lg group">
-            Tratamiento Personalizado
-            <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+            <Link href="/onboarding" >
+              Tratamiento Personalizado
+            </Link>
+            <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" /><ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
           </Button>
         </div>
       </div>

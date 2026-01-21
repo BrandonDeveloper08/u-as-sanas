@@ -45,7 +45,7 @@ const Reviews = () => {
             <span className="text-gradient">Pacientes Reales</span>
           </h2>
           <p className="text-muted-foreground text-lg">
-            Únete a miles de pacientes satisfechos que han recuperado su confianza 
+            Únete a miles de pacientes satisfechos que han recuperado su confianza
             con nuestros planes de tratamiento personalizados.
           </p>
         </div>
@@ -80,11 +80,10 @@ const Reviews = () => {
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star
                       key={i}
-                      className={`w-4 h-4 ${
-                        i < review.rating
+                      className={`w-4 h-4 ${i < review.rating
                           ? "fill-amber-400 text-amber-400"
                           : "text-muted"
-                      }`}
+                        }`}
                     />
                   ))}
                 </div>
